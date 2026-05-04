@@ -13,3 +13,6 @@
 - **Department:** ICT, MBSTU
 
 ## 👨‍🏫 Supervised By
+- **Name:** Dr. Nazrul Islam
+- **Designation:** Associate Professor
+- **Department:** ICT, MBSTU
